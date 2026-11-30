@@ -145,7 +145,7 @@ async def record_live(url, title, thumb_url=None):
     thumb_path = download_thumb(thumb_url, title) if thumb_url else None
 
     if bot_app:
-        try: await bot_app.bot.send_message(chat_id=CHANNEL_ID, text=f"🔴 LIVE STARTED! 🎬✨\n\n🎥 {title}\n\n⏺️ Full Recording Started... 🚀\n📦 Live ඉවර වුනාම Full එක MixDrop + 45MB Parts Channel එකට එනවා! 🍿")
+        try: await bot_app.bot.send_message(chat_id=CHANNEL_ID, text=f"🔴 LIVE STARTED! 🎬✨\n\n🎥 {title}\n\n⏺️ Full Recording Started... 🚀\n📦 Live Full  MixDrop + 45MB Parts Channel ! 🍿")
         except: pass
 
     safe_title = "".join(c for c in title if c.isalnum() or c in (' ', '-', '_')).strip()[:30]
@@ -252,7 +252,7 @@ async def record_live(url, title, thumb_url=None):
                 await bot_app.bot.pin_chat_message(chat_id=CHANNEL_ID, message_id=sent.message_id, disable_notification=True)
                 print(f"📌 Pinned: {title}")
             except Exception as e:
-                print(f"Pin Failed (Bot Admin නැද්ද බලපන්): {e}")
+                print(f"Pin Failed (Bot Admin ): {e}")
         except Exception as e:
             print(f"Final Msg Failed: {e}")
 
@@ -279,7 +279,7 @@ async def monitor_loop():
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     msg = update.message
     if not msg: return
-    await msg.reply_text("👋 Welcome! 🤖✨\n\n🎬 Cartoon Live Auto Record Bot! 🍿\n\n📋 Commands:\n➕ /add <link> - Add Site 📌\n📃 /list - List Sites 👀\n➖ /remove <link> - Remove Site 🗑️\n📺 /live - Check Live 🔴\n\n🔴 Live Started = Full Record! ⏺️\n☁️ Full -> MixDrop\n📦 Full -> 45MB Parts -> Channel! 📢\n📌 Thumbnail + MixDrop Pin! 📌\n⚡ Live කැඩුනොත් Part 2 Auto! 🔄\n🏁 Live End = Auto Stop! ✅\n\n🚀 Ready! Send /add to Start! ✨")
+    await msg.reply_text("👋 Welcome! 🤖✨\n\n🎬 Cartoon Live Auto Record Bot! 🍿\n\n📋 Commands:\n➕ /add <link> - Add Site 📌\n📃 /list - List Sites 👀\n➖ /remove <link> - Remove Site 🗑️\n📺 /live - Check Live 🔴\n\n🔴 Live Started = Full Record! ⏺️\n☁️ Full -> MixDrop\n📦 Full -> 45MB Parts -> Channel! 📢\n📌 Thumbnail + MixDrop Pin! 📌\n⚡ Live Part 2 Auto! 🔄\n🏁 Live End = Auto Stop! ✅\n\n🚀 Ready! Send /add to Start! ✨")
 
 async def add_site(update: Update, context: ContextTypes.DEFAULT_TYPE):
     msg = update.message
