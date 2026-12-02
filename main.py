@@ -21,6 +21,7 @@ PORT = 10000
 
 LINKS = [ "https://chaturbate.com/juanita_tay",
     "https://chaturbate.com/skinny_laura",
+         "https://chaturbate.com/aisha_funny/",
 
 ]
 WATCH_FILE = "watchlist.json"
