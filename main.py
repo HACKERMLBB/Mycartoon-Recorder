@@ -21,8 +21,8 @@ PORT = 10000
 
 LINKS = [ "https://chaturbate.com/juanita_tay",
     "https://chaturbate.com/skinny_laura",
-         "https://chaturbate.com/aisha_funny/",
-
+         "https://chaturbate.com/aisha_funny",
+"https://chaturbate.com/scarlet_miller_1",
 ]
 WATCH_FILE = "watchlist.json"
 recording_tasks = {}
@@ -137,6 +137,7 @@ async def split_and_send_telegram(bot, full_file, title, part_label):
 # ======================================================
 # FULL RECORD + PART 2 AUTO + PIN
 # RECORD ONLY WHEN LIVE
+# 1 HOUR = 1 PART -> MIXDROP -> NEXT PART
 # ======================================================
 async def record_live(url, title, thumb_url=None):
     os.makedirs('downloads', exist_ok=True)
@@ -155,7 +156,7 @@ async def record_live(url, title, thumb_url=None):
     total_tg_parts = 0
     full_part_no = 0
 
-    # Loop for Part 2, Part 3 if live disconnects
+    # Loop for Part 2, Part 3 if live disconnects OR 1 hour finished
     while True:
         # Check if live still exists - only 1 time
         m3u8 = get_m3u8_link(url)
@@ -164,15 +165,15 @@ async def record_live(url, title, thumb_url=None):
             break
 
         full_part_no += 1
-        label = f"FULL Part {full_part_no}" if full_part_no > 1 else "FULL"
+        label = f"FULL Part {full_part_no}"
         if full_part_no > 1 and bot_app:
             try: await bot_app.bot.send_message(chat_id=CHANNEL_ID, text=f"Live Reconnected!\n{title}\n{label} Recording Started...")
             except: pass
 
         full_file = f"downloads/{safe_title}_{label.replace(' ','_')}.mp4"
-        cmd = ['ffmpeg', '-y', '-reconnect', '1', '-reconnect_streamed', '1', '-reconnect_delay_max', '3', '-i', m3u8, '-c', 'copy', '-bsf:a', 'aac_adtstoasc', full_file]
+        cmd = ['ffmpeg', '-y', '-reconnect', '1', '-reconnect_streamed', '1', '-reconnect_delay_max', '3', '-i', m3u8, '-t', '3600', '-c', 'copy', '-bsf:a', 'aac_adtstoasc', full_file]
         print(f"Recording {label}...")
-        try: subprocess.run(cmd, capture_output=True, timeout=86400)
+        try: subprocess.run(cmd, capture_output=True, timeout=3700)
         except: print(f"{label} Timeout")
 
         if not os.path.exists(full_file) or os.path.getsize(full_file) < 100000:
