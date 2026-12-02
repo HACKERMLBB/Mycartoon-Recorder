@@ -23,6 +23,7 @@ LINKS = [ "https://chaturbate.com/juanita_tay",
     "https://chaturbate.com/skinny_laura",
          "https://chaturbate.com/aisha_funny",
 "https://chaturbate.com/scarlet_miller_1",
+         "https://chaturbate.com/chlooee_",
 ]
 WATCH_FILE = "watchlist.json"
 recording_tasks = {}
