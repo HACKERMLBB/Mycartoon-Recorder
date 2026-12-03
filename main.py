@@ -262,7 +262,7 @@ async def monitor_loop():
                     task.add_done_callback(lambda t, u=url: recording_tasks.pop(u, None))
         except Exception as e: print(f"Monitor Error: {e}")
         # Old 10s removed - now 300s = 5 minutes
-        await asyncio.sleep(300)
+        await asyncio.sleep(30)
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     msg = update.message
