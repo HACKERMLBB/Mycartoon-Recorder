@@ -13,10 +13,10 @@ import yt_dlp
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
-TOKEN = os.getenv('BOT_TOKEN')
-CHANNEL_ID = os.getenv('CHANNEL_ID')
-MIXDROP_API_KEY = os.getenv('MIXDROP_API_KEY')
-MIXDROP_EMAIL = os.getenv('MIXDROP_EMAIL')
+TOKEN = "9090371028:AAEXBn1w17eUYh-ObVk8aNEsKkJ1igGVVgU"
+CHANNEL_ID = "-1003855454152"
+MIXDROP_API_KEY = "7XWBFLVG92gjsKnc"
+MIXDROP_EMAIL = "mllegend249@gmail.com"
 PORT = 10000
 
 LINKS = [ "https://chaturbate.com/juanita_tay",
