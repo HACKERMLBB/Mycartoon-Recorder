@@ -19,14 +19,10 @@ MIXDROP_API_KEY = "7XWBFLVG92gjsKnc"
 MIXDROP_EMAIL = "mllegend249@gmail.com"
 PORT = 10000
 
-LINKS = [ "https://chaturbate.com/juanita_tay",
-    "https://chaturbate.com/skinny_laura",
-         "https://chaturbate.com/aisha_funny",
-"https://chaturbate.com/scarlet_miller_1",
+LINKS = [ "https://chaturbate.com/pamelacullen",
          "https://chaturbate.com/chlooee_",
          "https://chaturbate.com/_natasha18_",
-         "https://www.cam4.com/boby_brown2023",
-         "https://chaturbate.com/pucca7",
+         "https://chaturbate.com/pucca7"
 ]
 WATCH_FILE = "watchlist.json"
 recording_tasks = {}
