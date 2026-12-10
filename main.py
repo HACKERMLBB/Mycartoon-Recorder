@@ -23,6 +23,7 @@ LINKS = [ "https://chaturbate.com/pamelacullen",
          "https://chaturbate.com/chlooee_",
          "https://chaturbate.com/_natasha18_",
          "https://chaturbate.com/pucca7"
+         "https://chaturbate.com/skinny_laura",
 ]
 WATCH_FILE = "watchlist.json"
 recording_tasks = {}
