@@ -19,7 +19,8 @@ MIXDROP_API_KEY = "7XWBFLVG92gjsKnc"
 MIXDROP_EMAIL = "mllegend249@gmail.com"
 PORT = 10000
 
-LINKS = [ "https://chaturbate.com/pamelacullen",
+LINKS = [ 
+         "https://chaturbate.com/pamelacullen",
          "https://chaturbate.com/chlooee_",
          "https://chaturbate.com/_natasha18_",
          "https://chaturbate.com/pucca7",
